@@ -8,7 +8,7 @@ EH_NAMESPACE  = "UberEventshubb"
 EH_NAME = "ubertopic"
 
 
-EH_CONN_STR  = "Endpoint=sb://ubereventshubb.servicebus.windows.net/;SharedAccessKeyName=ListenPolicy;SharedAccessKey=9ihvhiHPeHro2T1rWUeAEV9HA4P1gwzNa+AEhNbC8nc=;EntityPath=ubertopic"
+EH_CONN_STR  = spark.conf.get("connection_string")
 
 KAFKA_OPTIONS = {
   "kafka.bootstrap.servers"  : f"{EH_NAMESPACE}.servicebus.windows.net:9093",
