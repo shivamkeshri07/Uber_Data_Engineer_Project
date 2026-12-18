@@ -8,9 +8,6 @@ An end-to-end scalable data engineering pipeline built on **Microsoft Azure** an
 
 <img width="1920" height="1080" alt="System Architecture" src="https://github.com/user-attachments/assets/c4fcfab1-ccd9-4d92-ae4c-1545a024bb3c" />
 
-
-*(Note: Upload your `architecture_clean.png` file to the root of your GitHub repository so it displays automatically here!)*
-
 ---
 
 ## 🔄 End-to-End Data Workflow
